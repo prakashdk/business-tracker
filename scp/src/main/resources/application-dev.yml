@@ -1,0 +1,20 @@
+spring:
+  port: 8080
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/hobby
+    username: postgres
+    password: 
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+security:
+  jwt:
+    secret: 5367566859703373367639792F423F452848284D6251655468576D5A71347437
